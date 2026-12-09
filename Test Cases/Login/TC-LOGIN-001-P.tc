@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify role user can be login with valid credentials</description>
+   <name>TC-LOGIN-001-P</name>
+   <tag>Regression, Login</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e283a855-4e6b-4ea3-ac35-d3f1c67b4ad6</testCaseGuid>
+</TestCaseEntity>
