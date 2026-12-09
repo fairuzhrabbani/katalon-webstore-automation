@@ -43,5 +43,7 @@ WebUI.verifyElementVisible(findTestObject('DashboardScreen/lable_account_email')
 
 WebUI.verifyElementVisible(findTestObject('DashboardScreen/lable_role'), FailureHandling.STOP_ON_FAILURE)
 
+WebUI.verifyElementText(findTestObject('DashboardScreen/lable_role'), 'user')
+
 WebUI.closeBrowser()
 
