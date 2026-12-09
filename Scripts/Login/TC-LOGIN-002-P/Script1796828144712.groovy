@@ -17,3 +17,33 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl(GlobalVariable.url)
+
+WebUI.verifyElementVisible(findTestObject('Object Repository/LoginScreen/input_email'), FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyElementVisible(findTestObject('Object Repository/LoginScreen/input_password'), FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyElementVisible(findTestObject('Object Repository/LoginScreen/button_Login'), FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyElementVisible(findTestObject('Object Repository/LoginScreen/a_Sign up now'), FailureHandling.STOP_ON_FAILURE)
+
+WebUI.setText(findTestObject('LoginScreen/input_email'), findTestData('Login/LoginData').getValue('email', 1))
+
+WebUI.setText(findTestObject('LoginScreen/input_password'), findTestData('Login/LoginData').getValue('password', 1))
+
+WebUI.click(findTestObject('LoginScreen/button_Login'))
+
+WebUI.waitForPageLoad(0)
+
+WebUI.verifyElementVisible(findTestObject('DashboardScreen/lable_account_email'), FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyElementVisible(findTestObject('DashboardScreen/lable_role'), FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyElementText(findTestObject('DashboardScreen/lable_role'), 'admin')
+
+WebUI.closeBrowser()
+
