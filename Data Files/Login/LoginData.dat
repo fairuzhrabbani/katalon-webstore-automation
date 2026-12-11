@@ -10,15 +10,17 @@
    <dataSourceUrl></dataSourceUrl>
    <driver>InternalData</driver>
    <data>admin%40example.com Password123</data>
+   <data>fairuz%40example.com Password123</data>
+   <data>example%40example.com Password</data>
    <internalDataColumns>
       <columnIndex>0</columnIndex>
       <name>email</name>
-      <size>1</size>
+      <size>3</size>
    </internalDataColumns>
    <internalDataColumns>
       <columnIndex>1</columnIndex>
       <name>password</name>
-      <size>1</size>
+      <size>3</size>
    </internalDataColumns>
    <isInternalPath>false</isInternalPath>
    <query></query>

@@ -31,19 +31,27 @@ WebUI.verifyElementVisible(findTestObject('Object Repository/LoginScreen/button_
 
 WebUI.verifyElementVisible(findTestObject('Object Repository/LoginScreen/a_Sign up now'), FailureHandling.STOP_ON_FAILURE)
 
+WebUI.takeFullPageScreenshot(FailureHandling.STOP_ON_FAILURE)
+
 WebUI.setText(findTestObject('LoginScreen/input_email'), findTestData('Login/LoginData').getValue('email', 1))
 
 WebUI.setText(findTestObject('LoginScreen/input_password'), findTestData('Login/LoginData').getValue('password', 1))
 
-WebUI.click(findTestObject('LoginScreen/button_Login'))
+WebUI.takeFullPageScreenshot(FailureHandling.STOP_ON_FAILURE)
 
-WebUI.waitForPageLoad(0)
+WebUI.click(findTestObject('LoginScreen/button_Login'))
 
 WebUI.verifyElementVisible(findTestObject('DashboardScreen/lable_account_email'), FailureHandling.STOP_ON_FAILURE)
 
 WebUI.verifyElementVisible(findTestObject('DashboardScreen/lable_role'), FailureHandling.STOP_ON_FAILURE)
 
-WebUI.verifyElementText(findTestObject('DashboardScreen/lable_role'), 'admin')
+String actualText = WebUI.getText(findTestObject('DashboardScreen/lable_role'))
+
+assert actualText == 'admin'
+
+WebUI.verifyElementText(findTestObject('DashboardScreen/lable_role'), actualText)
+
+WebUI.takeFullPageScreenshot(FailureHandling.STOP_ON_FAILURE)
 
 WebUI.closeBrowser()
 

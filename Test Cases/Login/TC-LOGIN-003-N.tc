@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify user can't be loggin when invalid credentials</description>
+   <name>TC-LOGIN-003-N</name>
+   <tag>Regression,Login</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fe9370ad-4301-408f-bb67-605605875428</testCaseGuid>
+</TestCaseEntity>
