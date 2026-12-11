@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_VERIFY_DB_QUERY</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>823c77b8-15d9-4c62-99e4-14877bb7584e</testCaseGuid>
+</TestCaseEntity>
