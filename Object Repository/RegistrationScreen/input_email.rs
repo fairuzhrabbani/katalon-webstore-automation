@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>(//input[@value=''])[2]</value>
+         <value>//input[@type = 'email' and @placeholder = 'Enter email']</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>68a797fb-0078-476b-9af1-51fe60bdcec8</webElementGuid>
+      <webElementGuid>66347a27-6e24-4219-8121-d6e6236fb017</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -31,7 +31,7 @@
       <name>type</name>
       <type>Main</type>
       <value>email</value>
-      <webElementGuid>740678eb-a17f-4ff0-90e9-def135421568</webElementGuid>
+      <webElementGuid>5e2ec876-1aa1-472f-9931-a94dab9d670f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>placeholder</name>
       <type>Main</type>
       <value>Enter email</value>
-      <webElementGuid>22376865-902b-4bf5-a21e-0af6f6d3c3ff</webElementGuid>
+      <webElementGuid>0ac4941d-eff1-476a-9672-6e148d4d7704</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +47,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;root&quot;)/main[@class=&quot;auth-page&quot;]/section[@class=&quot;auth-panel&quot;]/form[@class=&quot;form-stack&quot;]/label[@class=&quot;field&quot;]/input[1]</value>
-      <webElementGuid>30e8fd76-05fa-4738-8954-b33387ba6d55</webElementGuid>
+      <webElementGuid>e51aae74-b0ff-46b3-9705-cc4ea52d2a53</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -55,7 +55,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>(//input[@value=''])[2]</value>
-      <webElementGuid>91d47a02-2f52-46c8-bfaf-89f6c3e88481</webElementGuid>
+      <webElementGuid>4158fce9-8756-4125-9a44-3587355b87a4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,7 +63,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='root']/main/section/form/label[2]/input</value>
-      <webElementGuid>f658271a-34e5-42f9-a468-9278013469d0</webElementGuid>
+      <webElementGuid>f27aaf08-1751-4574-b995-c3220705e6db</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//label[2]/input</value>
-      <webElementGuid>00064fa0-eeec-4d77-9c28-eb19e3f1bfd8</webElementGuid>
+      <webElementGuid>23ac8dd1-b902-4c2f-8e7f-41928a36a43d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,6 +79,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'email' and @placeholder = 'Enter email']</value>
-      <webElementGuid>0bff5d7f-f37f-4993-ab28-6992201325c4</webElementGuid>
+      <webElementGuid>eb23f23e-d601-4d59-9d6c-51055e969a9b</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>
