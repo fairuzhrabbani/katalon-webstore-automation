@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
-   <description>Verify role user can be login with valid credentials</description>
+   <description>Verify role admin can be login with valid credentials</description>
    <name>TC-LOGIN-002-P</name>
    <tag>Regression,Login</tag>
    <comment></comment>

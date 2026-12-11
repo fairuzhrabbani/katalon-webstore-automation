@@ -25,25 +25,49 @@ WebUI.navigateToUrl(GlobalVariable.url)
 
 WebUI.verifyElementVisible(findTestObject('Object Repository/LoginScreen/input_email'), FailureHandling.STOP_ON_FAILURE)
 
+//WebUI.verifyElementVisible(findTestObject('LoginScreen/span_Email'))
+//
+//WebUI.verifyElementText(findTestObject('LoginScreen/span_Email'), findTestData('GlobalVariables/GlobalVariables').getValue(
+//        'E', 2))
+verifyElement(findTestObject('LoginScreen/span_Email'), findTestData('GlobalVariables/GlobalVariables').getValue('E', 2), 
+    FailureHandling.CONTINUE_ON_FAILURE)
+
 WebUI.verifyElementVisible(findTestObject('Object Repository/LoginScreen/input_password'), FailureHandling.STOP_ON_FAILURE)
 
 WebUI.verifyElementVisible(findTestObject('Object Repository/LoginScreen/button_Login'), FailureHandling.STOP_ON_FAILURE)
 
 WebUI.verifyElementVisible(findTestObject('Object Repository/LoginScreen/a_Sign up now'), FailureHandling.STOP_ON_FAILURE)
 
+WebUI.verifyElementText(findTestObject('LoginScreen/span_Password'), findTestData('GlobalVariables/GlobalVariables').getValue(
+        'P', 1))
+
+WebUI.takeFullPageScreenshot(FailureHandling.STOP_ON_FAILURE)
+
 WebUI.setText(findTestObject('LoginScreen/input_email'), GlobalVariable.USER_EMAIL)
 
 WebUI.setText(findTestObject('LoginScreen/input_password'), GlobalVariable.USER_PASSWORD)
 
-WebUI.click(findTestObject('LoginScreen/button_Login'))
+WebUI.takeFullPageScreenshot(FailureHandling.STOP_ON_FAILURE)
 
-WebUI.waitForPageLoad(0)
+WebUI.click(findTestObject('LoginScreen/button_Login'))
 
 WebUI.verifyElementVisible(findTestObject('DashboardScreen/lable_account_email'), FailureHandling.STOP_ON_FAILURE)
 
 WebUI.verifyElementVisible(findTestObject('DashboardScreen/lable_role'), FailureHandling.STOP_ON_FAILURE)
 
-WebUI.verifyElementText(findTestObject('DashboardScreen/lable_role'), 'user')
+String actualText = WebUI.getText(findTestObject('DashboardScreen/lable_role'))
+
+assert actualText == 'user'
+
+WebUI.verifyElementText(findTestObject('DashboardScreen/lable_role'), actualText)
+
+WebUI.takeFullPageScreenshot(FailureHandling.STOP_ON_FAILURE)
 
 WebUI.closeBrowser()
+
+void verifyElement(TestObject testObject, String expectedText, FailureHandling flowControl = FailureHandling.CONTINUE_ON_FAILURE) {
+    WebUI.verifyElementVisible(testObject, flowControl)
+
+    WebUI.verifyElementText(testObject, expectedText, flowControl)
+}
 
